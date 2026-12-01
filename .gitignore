@@ -1,8 +1,8 @@
 /config/mail.local.php
 .env
 .env.*
-!/.env.example
+!/\.env.example
 /runtime/
 *.log
 .DS_Store
-Thumbs.db
+Thumbs.db
